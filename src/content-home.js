@@ -1,10 +1,10 @@
 const createContentHome = () => {
     const content = document.querySelector("#content");
 
-    const headline = document.createElement("h1");
+    const headline = document.createElement("h2");
     headline.textContent = "Welcome to our restaurant page!";
 
-    const image = document.createElement("div");
+    const image = document.createElement("img");
     image.textContent = "Some image";
 
     const pHistory = document.createElement("p");
@@ -17,8 +17,6 @@ const createContentHome = () => {
     content.appendChild(image);
     content.appendChild(pHistory);
     content.appendChild(pCuisine);
-
-    console.log('HTML (content) generated!');
 };
 
 export { createContentHome };
