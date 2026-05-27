@@ -1,4 +1,4 @@
-const createHtmlContent = () => {
+const createContentHome = () => {
     const content = document.querySelector("#content");
 
     const headline = document.createElement("h1");
@@ -21,4 +21,4 @@ const createHtmlContent = () => {
     console.log('HTML (content) generated!');
 };
 
-export { createHtmlContent };
+export { createContentHome };

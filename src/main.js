@@ -1,5 +1,5 @@
 console.log('Hello!');
 
-import { createHtmlContent } from "./content.js";
+import { createContentHome } from "./content-home.js";
 
-createHtmlContent();
+createContentHome();
