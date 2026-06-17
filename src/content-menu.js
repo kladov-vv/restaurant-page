@@ -47,11 +47,11 @@ const createContentMenu = () => {
             menuItemName.textContent = menuItem.name;
             menuItemContainer.appendChild(menuItemName);
 
-            const menuItemPrice = document.createElement('p');
+            const menuItemPrice = document.createElement('span');
             menuItemPrice.textContent = menuItem.price;
             menuItemContainer.appendChild(menuItemPrice);
 
-            const menuItemDescription = document.createElement('p');
+            const menuItemDescription = document.createElement('span');
             menuItemDescription.textContent = menuItem.description;
             menuItemContainer.appendChild(menuItemDescription);
         });
