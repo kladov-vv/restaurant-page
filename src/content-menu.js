@@ -45,14 +45,17 @@ const createContentMenu = () => {
             
             const menuItemName = document.createElement('h4');
             menuItemName.textContent = menuItem.name;
+            menuItemName.classList.add('menu-item-name');
             menuItemContainer.appendChild(menuItemName);
 
             const menuItemPrice = document.createElement('span');
             menuItemPrice.textContent = menuItem.price;
+            menuItemPrice.classList.add('menu-item-price');
             menuItemContainer.appendChild(menuItemPrice);
 
             const menuItemDescription = document.createElement('span');
             menuItemDescription.textContent = menuItem.description;
+            menuItemDescription.classList.add('menu-item-description');
             menuItemContainer.appendChild(menuItemDescription);
         });
     }
